@@ -9,6 +9,13 @@ File Structure will be more crucial to finding what our files are and what they 
   * index.html
   * index.js (maybe renamed for readability)
 
+# Commits
+When you are writing the summary for your commit (50 chars or less) it is common practice to do it in the present tense. So if for instance you added a function called addthree(), you would write the summary as:
+
+add function addthree() to index.js
+
+Description is where you are able to go in depth of the functionality.
+
 # Version Numbering
 Version numbering will follow very loosely the standards set in SemVer 2.0.0.
 
