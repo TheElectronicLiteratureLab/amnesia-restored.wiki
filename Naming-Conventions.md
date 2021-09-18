@@ -1,3 +1,46 @@
+All naming conventions stated and outlined in the brand book are to be followed. However, when it comes to naming JavaScript files, there are some exceptions.
+
+File Structure will be more crucial to finding what our files are and what they do. Current working file structure:
+* Root
+  * fnt
+  * dsk
+  * css
+  * scr
+  * index.html
+  * index.js (maybe renamed for readability)
+
 # Version Numbering
+Version numbering will follow very loosely the standards set in SemVer 2.0.0.
+x.y.z-<milestone>
+x = Major Release
+y = Minor Release
+z = Patches and Bug Fixes
+
+<milestone> = alpha, beta
+This will allow us to track our progress more, and have a version to rollback to just in case something catastrophic happens. (I've already had this happen once on a separate project).
+
+**All builds will be appended with alpha before October 6th**
+Our project will start from at 0.1.0-alpha
+
+**After October 6th beta will be appended instead**
+0.1.0-beta?
 
 # Room Ids
+Because of the complicated nature of rooms and the sheer number of them we need an easy way to remember and connect them.
+
+## Non-Street Rooms
+ex. Hotel Room
+roomId: hote-room
+If one of the exits to the room is a continuation of previous room, append with a dash and number starting from 1.
+
+## Street Rooms
+Before dash: East to West
+After dash: North to South
+
+ex. 53rd St and 5th Ave: roomId: 53-5
+
+**For named streets:**
+ex. 59th St. and Central Pk. W.: roomId: 59-cent
+
+ex. Park Row and Centre St.: roomId: park-cent
+
