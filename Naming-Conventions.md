@@ -11,18 +11,23 @@ File Structure will be more crucial to finding what our files are and what they 
 
 # Version Numbering
 Version numbering will follow very loosely the standards set in SemVer 2.0.0.
-x.y.z-<milestone>
+
+x.y.z-[milestone]
+
 x = Major Release
+
 y = Minor Release
+
 z = Patches and Bug Fixes
 
-<milestone> = alpha, beta
+[milestone] = alpha, beta
+
 This will allow us to track our progress more, and have a version to rollback to just in case something catastrophic happens. (I've already had this happen once on a separate project).
 
-**All builds will be appended with alpha before October 6th**
+**All builds will be appended with alpha before October 6th**:
 Our project will start from at 0.1.0-alpha
 
-**After October 6th beta will be appended instead**
+**After October 6th beta will be appended instead**:
 0.1.0-beta?
 
 # Room Ids
