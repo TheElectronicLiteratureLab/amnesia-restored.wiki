@@ -37,6 +37,9 @@ Our project will start from at 0.1.0-alpha
 **After October 6th beta will be appended instead**:
 0.1.0-beta?
 
+As we get further into the project weekly builds will be as follows: yyyymmdd-amnesiarelapsed-wk (This will likely change after talking to Andrew)
+
+
 # Room Ids
 Because of the complicated nature of rooms and the sheer number of them we need an easy way to remember and connect them.
 
