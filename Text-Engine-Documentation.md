@@ -16,20 +16,19 @@ An HTML-based text adventure game engine. Small and easy to use with no dependen
 
 Very little programming is required, but several JavaScript hooks are provided if you are inclined to use them!
 
-### How do I use it?
+# How do I use it?
 To create your own adventure, you can use one of the files in the [game-disks](https://github.com/okaybenji/text-engine/blob/master/game-disks) folder as a template. For example, take a look at [the disk called newDiskTemplate](https://github.com/okaybenji/text-engine/blob/master/game-disks/new-disk-template.js).
 
 Include your "game disk" (JSON data) in index.html and load it with `loadDisk(myGameData)`. (Look at [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) in the repo for an example.)
 
 The end product will be your very own text adventure game, similar to [this one](http://okaybenji.github.io/text-engine). It's a good idea to give that game a try to get introduced to the engine.
 
-![Demo Screenshot](screenshot.gif "Demo Screenshot")
 
 `text-engine` uses a disk metaphor for the data which represents your game, like the floppy disks of yore.
 
 Including [index.js](https://github.com/okaybenji/text-engine/blob/master/index.js) from this repository in your [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) `<script>` adds a several functions to the global namespace. One of these is called `loadDisk`. `loadDisk` accepts a single argument, which is your disk -- a standard JavaScript object (JSON).
 
-## Disks
+# Disks
 A disk is a JavaScript object which describes your game. At minimum, it must have these two top-level properties:
 
 | Property    | Type     | Description |
@@ -46,7 +45,7 @@ There are other properties you can choose to include if you like:
 
 You can also attach any arbitrary data you wish. For instance, you could have a number called "health" that you use to keep track of your player's condition.
 
-### What's a room?
+# What's a room?
 A room is a JavaScript object. You usually want a room to have the following properties:
 
 | Property  | Type     | Description |
@@ -65,7 +64,7 @@ Rooms can have these other optional properties as well:
 | `onEnter` | Function | Function to be called when the player enters this room. |
 | `onLook` | Function | Function to be called when the player issues the `look` command in this room. |
 
-### What's an exit?
+# What's an exit?
 
 An exit is an object with the following properties:
 
@@ -80,7 +79,7 @@ An exit can optionally have a `block` as well:
 | -------- | ------ | ----------- |
 | `block`  | String | Line to be printed if the player tries to use this exit. If this property exists, the player cannot use the exit. |
 
-### What's an item?
+# What's an item?
 
 An item is an object with a name:
 
@@ -98,7 +97,7 @@ Items can have these other optional properties as well:
 | `onLook`     | Function | Function to be called when the player looks at the item. |
 | `onTake`     | Function | Function to be called when the player takes the item. |
 
-### What's a character?
+# What's a character?
 
 A character is an object with the following properties:
 
@@ -116,7 +115,7 @@ Characters can have these other optional properties as well:
 | `onTalk`     | Function | Function to be called when the player talks to the character. |
 | `onLook`     | Function | Function to be called when the player looks at the character. |
 
-### What's a topic?
+# What's a topic?
 
 A topic is something you can talk to a character about, and as you may have guessed, is a JavaScript object. A topic requires an `option`, and either a `line` or an `onSelected` function, or both:
 
@@ -136,14 +135,14 @@ Topics can have these other optional properties as well:
 
 That's everything! If you've made a JSON object with a `roomId` and a list of `rooms` -- that is, a disk -- you've got a playable game!
 
-### How do I play it?
+# How do I play it?
 Just pass a reference to your disk to the loadDisk function. Take a look at [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) to see an example.
 
 I've saved my disk to a `const` variable called `demoDisk` in [game-disks/demo-disk.js](https://github.com/okaybenji/text-engine/blob/master/game-disks/demo-disk.js). I've included that file and `index.js` in my HTML file, and added a script tag with a single line to call `loadDisk(demoDisk)`. The game boots when [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) is loaded in a web browser.
 
 You can use the included [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) file in your own project, or you can create your own.
 
-#### Making your own HTML file
+# Making your own HTML file
 
 Sometimes you just want to start from scratch. If you wish to make your own HTML file, just be sure it contains the following two elements:
 
@@ -171,12 +170,12 @@ Once your game is running, the player can use the following commands:
   HELP:   this help menu
 ```
 
-## Functions
+# Functions
 Functions are reuseable bits of JavaScript code. text-engine provides several of these which you can use, for instance in callbacks like `onUse`, `onLook`, `onEnter`, etc.
 
 Writing and using functions is optional, but they give you a great deal more flexibility with the sort of game you can make.
 
-### println
+## println
 Print a line of text to the console. It takes up to two arguments:
 
 | Argument     | Type     | Description |
@@ -184,28 +183,28 @@ Print a line of text to the console. It takes up to two arguments:
 | `line`       | String   | The text to be printed. |
 | `className`  | String   | *Optional.* The name of a CSS class to apply to the line. You can use this to style the text. |
 
-### pickOne
+## pickOne
 Get a random item from an array. It takes one argument:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
 | `arr`        | Array    | The array with the items to pick from. |
 
-### getRoom
+## getRoom
 Get a reference to a room by its ID. It takes one argument:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
 | `id`         | String   | The unique identifier for the room. |
 
-### enterRoom
+## enterRoom
 Move the player to particular room. It takes one argument:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
 | `id`         | String   | The unique identifier for the room. |
 
-### getExit
+## getExit
 Get a reference to an exit by its direction name from a list of exits. It takes two argument:
 
 | Argument     | Type     | Description |
@@ -213,7 +212,7 @@ Get a reference to an exit by its direction name from a list of exits. It takes 
 | `dir`        | String   | The name of the exit's `dir` (direction) property, e.g. "north". |
 | `exits`      | Array    | The list of exits to search. (Usually you would get a reference to a room and pass `room.exits`.) |
 
-### getCharacter
+## getCharacter
 Get a reference to a character. It takes up to two arguments:
 
 | Argument     | Type     | Description |
@@ -221,14 +220,14 @@ Get a reference to a character. It takes up to two arguments:
 | `name`       | String   | The character's name. |
 | `chars`      | Array    | *Optional.* The array of characters to search. Defaults to searching all characters on the disk. |
 
-### getCharactersInRoom
+## getCharactersInRoom
 Get an array containing references to each character in a particular room. It takes one argument:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
 | `roomId`     | String   | The unique identifier for the room. |
 
-### getItemInRoom
+## getItemInRoom
 Get a reference to an item in a particular room. It takes two arguments:
 
 | Argument     | Type     | Description |
@@ -236,21 +235,21 @@ Get a reference to an item in a particular room. It takes two arguments:
 | `itemName`   | String   | The name of the item. |
 | `roomId`     | String   | The unique identifier for the room. |
 
-### getItemInInventory
+## getItemInInventory
 Get a reference to an item in the player's inventory. It takes one argument:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
 | `name`       | String   | The name of the item. |
 
-### Commands
+# Commands
 Every command a player can issue in the game has a corresponding function in text-engine.
 
 For instance, there's a function called "go" that gets called when the player types GO.
 
 You can add your own custom commands, as well. Take a look at [the "unlock" command in game-disks/demo-disk.js](https://github.com/okaybenji/text-engine/blob/07d5d7488ff00b9d4ceaf6e36a5e0e654b21b7ae/game-disks/demo-disk.js#L463-L482) for an example.
 
-#### Overriding the default command set
+# Overriding the default command set
 If existing commands don't work how you want them to, you can override them by reassigning them to your own function code.
 
 For instance, you may wish to implement your own versions of the "save" and "load" commands. Or you may not wish to include `save` or `load` at all.
@@ -282,10 +281,10 @@ commands = [{walk: () => println(‘you walk’), talk: () => println(‘you tal
 
 If you do remove some or all of the default commands, you'll want to override the `help` function as well so that it doesn't list commands which are not supported by your game.
 
-### Other Functions
+# Other Functions
 There are several other functions available in the engine! Feel free to take a peek at the [source code](https://github.com/okaybenji/text-engine/blob/master/index.js). It's designed to be open and simple to use and to customize.
 
-### A word of caution regarding SAVE/LOAD
+# A word of caution regarding SAVE/LOAD
 The default implementation of saving and loading games in text-engine is quite simple. It converts the current state of the entire game disk to a string and saves that to your browser's Local Storage.
 
 This simplicity comes at a cost. **Here there be dragons.** There are several things you must keep in mind as you write your disk if you want the built-in save functionality to work correctly.
@@ -314,20 +313,20 @@ If you are writing functions for your game, you'll need to keep these in mind as
 }
 ```
 
-## Etc.
-### Useful Tools
+# Etc.
+## Useful Tools
 * [REXPaint](https://www.gridsagegames.com/rexpaint) - Makes creating ASCII art super easy.
 * [ASCII-Code.com](http://www.ascii-code.com) - Convenient for copying and pasting ASCII characters.
 * [Text to ASCII Art Generator](http://patorjk.com/software/taag/#p=display&h=2&v=2&f=ANSI%20Regular&t=text%0A-engine) - Make ASCII logos from text.
 
-### Acknowledgments
+## Acknowledgments
 * Engine inspired in part by [TextAdventure.js](https://github.com/TheBroox/TextAdventure.js).
 * Unlimited Adventure demo inspired by [Forgotten](https://sophiapark.itch.io/forgotten) by Sophia Park, Arielle Grimes, and Emilie Sovis and also [this screenshot](https://cdn-images-1.medium.com/max/1600/1*IRP1NLN5jQTwuWNfXXhjPA.gif), whatever it is.
 * "Ultimate Apple II Font" from [KreativeKorp](http://www.kreativekorp.com/software/fonts/apple2.shtml).
 * Some ASCII art adapted from [ASCII Art Archive](https://www.asciiart.eu/buildings-and-places/castles).
 * Special thanks to [Caleb Creed](https://github.com/thirdcreed) for helping me flesh out the features for text-engine 2.0 and for designing and writing the auto-complete functionality.
 
-### Updates
+# Updates
 
 * 2.0.0: Added characters, conversations, auto-complete, `items` command, `save` & `load` commands, navigation shortcuts, global methods for utility or overriding, support for custom commands, `onLook` & `onTalk` callbacks, upgraded `go` command, support for `blocks` on exits, support for providing class name to `println` function, support for randomizing printed lines, bold/italic/underline text, various bug fixes & improvements.
 * 1.3.0: Rooms can define `onEnter` methods.
