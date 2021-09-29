@@ -10,11 +10,18 @@ A list of all the mechanics that will be included and we want to include through
 ## Map
 * Contemporary Map + Subway
 
+The map will use the leaflet.js API, which is a lightweight client-side map library.
+Use:
+* Will show where the player is using a marker.
+* Will show POI on map when player encounters them for the first time.
+* Switch between subway and street view.
+* Zoom in and out and scroll.
+
 ## Address Book
 
 ## Inventory
 * Brochure Key Item
-* X-Indexer + acceceible version
+* X-Indexer + accessible version
 
 ## Status Bar
 * Hunger
@@ -27,6 +34,9 @@ A list of all the mechanics that will be included and we want to include through
 * Scrolling History
 
 # Stretch Goals
+
+## Difficulty Levels
+* This will most likely come with playtesting.
 
 ## Journal that carries over multiple playthroughs
 
