@@ -1,4 +1,4 @@
-Where a list of all commands live
+Exhaustive list of all commands that player can use in game and description of what it does.
 
 # Debug Commands
 These will be disabled/deleted once game is fully released.
