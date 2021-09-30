@@ -28,6 +28,9 @@ The end product will be your very own text adventure game, similar to [this one]
 
 Including [index.js](https://github.com/okaybenji/text-engine/blob/master/index.js) from this repository in your [index.html](https://github.com/okaybenji/text-engine/blob/master/index.html) `<script>` adds a several functions to the global namespace. One of these is called `loadDisk`. `loadDisk` accepts a single argument, which is your disk -- a standard JavaScript object (JSON).
 
+With the Amnesia: Restored project we heavily modified many parts of the game internally. This codebase is a good jumping off point.
+
+
 # Disks
 A disk is a JavaScript object which describes your game. At minimum, it must have these two top-level properties:
 
