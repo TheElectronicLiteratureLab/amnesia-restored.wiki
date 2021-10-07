@@ -3,11 +3,10 @@ All naming conventions stated and outlined in the brand book are to be followed.
 File Structure will be more crucial to finding what our files are and what they do. Current working file structure:
 * Root
   * fnt
-  * dsk
   * css
   * scr
   * index.html
-  * index.js (maybe renamed for readability)
+Scripts will be delineated by their respective library folder and will NOT be abbreviated for sake of findability.
 
 # Commits
 When you are writing the summary for your commit (50 chars or less) it is common practice to do it in the present tense. So if for instance you added a function called addthree(), you would write the summary as:
@@ -32,10 +31,10 @@ z = Patches and Bug Fixes
 This will allow us to track our progress more, and have a version to rollback to just in case something catastrophic happens. (I've already had this happen once on a separate project).
 
 **All builds will be appended with alpha before October 6th**:
-Our project will start from at 0.1.0-alpha
+Our project will start from at v0.1.0-alpha
 
 **After October 6th beta will be appended instead**:
-0.1.0-beta?
+v0.1.0-beta
 
 As we get further into the project weekly builds will be as follows: yyyymmdd-amnesiarelapsed-wk (This will likely change after talking to Andrew)
 
@@ -43,10 +42,11 @@ As we get further into the project weekly builds will be as follows: yyyymmdd-am
 # Room Ids
 Because of the complicated nature of rooms and the sheer number of them we need an easy way to remember and connect them.
 
+**If one of the exits to the room is a continuation of previous room, append with a dash and number starting from 1.**
+
 ## Non-Street Rooms
 ex. Hotel Room
 roomId: hote-room
-If one of the exits to the room is a continuation of previous room, append with a dash and number starting from 1.
 
 ## Street Rooms
 Before dash: East to West
