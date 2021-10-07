@@ -10,9 +10,9 @@ Gives you a rag and bottle of cleaner. Randomly encountered.
 ## Hotel phone
 ## Street phones
 
-#Tenements
+# Tenements
 
-#Subways
+# Subways
 Fast Travel System
 ## Classic
 ## Normal
