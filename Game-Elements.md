@@ -4,7 +4,8 @@ Gives you a rag and bottle of cleaner. Randomly encountered.
 # **Restaurants**
 ## Pizzeria
 ## Luncheonette
-## Nicky's?
+## Neddicks
+## Gyro House
 
 # Phone
 ## Hotel phone
