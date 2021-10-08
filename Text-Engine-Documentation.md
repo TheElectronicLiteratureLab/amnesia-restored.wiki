@@ -55,7 +55,6 @@ A room is a JavaScript object. You usually want a room to have the following pro
 | --------- | -------- | ----------- | 
 | `name`    | String   | The name of the room will be displayed each time it is entered. |
 | `id`      | String   | Contains the properties room id and the coordinates of said room |
-| `rId`     | String   | A unique string denoting what room |
 | `coord`   | Array    | An array showing the x and y coordinates of the room in relation to each other |
 | `desc`    | String   | Description of the room, displayed when it is first entered, and also when the player issues the `look` command. |
 | `exits`   | Array    | List of paths from this room. |
