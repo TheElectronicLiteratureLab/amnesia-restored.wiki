@@ -236,7 +236,7 @@ Get a reference to an item in a particular room. It takes two arguments:
 
 | Argument     | Type     | Description |
 | ------------ | -------- | ----------- |
-| `itemName`   | String   | The name of the item. |
+| `itemId`     | String   | The id of said of item. |
 | `roomId`     | String   | The unique identifier for the room. |
 
 ## getItemInInventory
