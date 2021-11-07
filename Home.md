@@ -6,3 +6,7 @@ Here are some major things to refer to and look at as we redevelop the game!
 
 [Learning Resources and Libraries](https://github.com/Starryahri/amnesia-restored/wiki/Learning-Resources-and-Libraries)
 
+[Game Commands](https://github.com/Starryahri/amnesia-restored/wiki/Commands)
+
+[Internal Functions](Functions)
+
