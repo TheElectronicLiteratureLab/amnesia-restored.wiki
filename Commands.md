@@ -2,9 +2,16 @@ Exhaustive list of all commands that player can use in game and description of w
 
 # Debug Commands
 These will be disabled/deleted once game is fully released.
+| Command Name | In-game | Description |
+| ----------- | -------- | ----------- |
+| devcom1 | `devcom1` \<internal-roomId\> | Teleport player to a given room. |
+| devcom2 | `devcom2` | Replenish full health. |
+***
 
 
 # 0 Argument Commands
+
+***
 
 # 1 Argument Commands
 | Command Name | In-game | Description |
