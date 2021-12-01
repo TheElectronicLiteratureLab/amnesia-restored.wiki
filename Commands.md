@@ -13,6 +13,8 @@ These will be disabled/deleted once game is fully released.
 
 # 0 Argument Commands
 
+| inv | `inv` | Pulls up inventory screen for Player to check items listed in inventory. |
+| dial | `dial` | Pulls up dial pad on screen for Player to enter in phone number. |
 ***
 
 # 1 Argument Commands
@@ -20,3 +22,4 @@ These will be disabled/deleted once game is fully released.
 | ----------- | -------- | ----------- |
 | drop | `drop` \<item\> | Drop item from inventory into current room. |
 | take | `take` \<item\> | Take item from room and put it into inventory. |
+
