@@ -12,7 +12,8 @@ These will be disabled/deleted once game is fully released.
 
 
 # 0 Argument Commands
-
+| Command Name | In-game | Description |
+| ----------- | -------- | ----------- |
 | inv | `inv` | Pulls up inventory screen for Player to check items listed in inventory. |
 | dial | `dial` | Pulls up dial pad on screen for Player to enter in phone number. |
 ***
