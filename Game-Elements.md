@@ -16,5 +16,5 @@ Gives you a rag and bottle of cleaner. Randomly encountered.
 # Subways
 Fast Travel System
 ## Classic
-## Normal
+## Modern
 ## Story
