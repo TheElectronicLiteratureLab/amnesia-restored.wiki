@@ -14,7 +14,10 @@ These will be disabled/deleted once game is fully released.
 # 0 Argument Commands
 | Command Name | In-game | Description |
 | ----------- | -------- | ----------- |
-| inventory | `inv` | Pulls up inventory screen for player to check items listed in inventory. |
+| inventory | `i` `inv` `inventory` | Pulls up inventory screen for player to check items listed in inventory. |
+| dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| look around | `look` | Looks at the room around you. Shows the description of the room. |
+| look | `look` \<noun\> | Displays the text "You look \<noun\>." |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
@@ -22,6 +25,11 @@ These will be disabled/deleted once game is fully released.
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+
 ***
 
 # 1 Argument Commands
