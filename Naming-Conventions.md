@@ -1,5 +1,6 @@
 # In Game
 **Bolded lettering indicates keywords to remember**
+
 _Italized lettering indicates what you can do._
 
 
