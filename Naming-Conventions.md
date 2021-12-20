@@ -1,9 +1,7 @@
 # In Game
-**Bolded lettering indicates something you can interact with.**
-
+**Bolded lettering indicates keywords to remember**
 _Italized lettering indicates what you can do._
 
-Underlined lettering indicates special keywords to remember.
 
 # Outside Game
 All naming conventions stated and outlined in the brand book are to be followed. However, when it comes to naming JavaScript files, there are some exceptions.
