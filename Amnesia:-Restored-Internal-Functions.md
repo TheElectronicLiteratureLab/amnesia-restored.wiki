@@ -1,4 +1,4 @@
-# pcommand.js functions
+Player Commands
 `inv`
 `look`
 `lookThusly`
