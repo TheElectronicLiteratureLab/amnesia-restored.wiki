@@ -8,6 +8,8 @@ File Structure will be more crucial to finding what our files are and what they 
   * index.html
 Scripts will be delineated by their respective library folder and will NOT be abbreviated for sake of findability.
 
+*Exception to that is the Leaflet library as the entire map broke when the scripts were not at the root of the scr folder.*
+
 # Commits
 When you are writing the summary for your commit (50 chars or less) it is common practice to do it in the present tense. So if for instance you added a function called addthree(), you would write the summary as:
 
@@ -36,8 +38,6 @@ Our project will start from at v0.1.0-alpha
 **After October 6th beta will be appended instead**:
 v0.1.0-beta
 
-As we get further into the project weekly builds will be as follows: yyyymmdd-amnesiarelapsed-wk (This will likely change after talking to Andrew)
-
 
 # Room Ids
 Because of the complicated nature of rooms and the sheer number of them we need an easy way to remember and connect them.
@@ -59,4 +59,9 @@ ex. 53rd St and 5th Ave: roomId: 53-5
 ex. 59th St. and Central Pk. W.: roomId: 59-cent
 
 ex. Park Row and Centre St.: roomId: park-cent
+
+# In Game
+**Bolded lettering indicates something you can interact with.**
+_Italized lettering indicates what you can do._
+Underlined lettering indicates special keywords to remember.
 
