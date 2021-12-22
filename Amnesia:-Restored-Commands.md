@@ -16,20 +16,20 @@ These will be disabled/deleted once game is fully released.
 | ----------- | -------- | ----------- |
 | inventory | `i` `inv` `inventory` | Pulls up inventory screen for player to check items listed in inventory. |
 | look around | `look` | Looks at the room around you. Shows the description of the room. |
-| look | `look` \<noun\> | Displays the text "You look \<noun\>." |
-| go | `go` \<direction\> | Moves player in a said direction, if it exists. |
-| n | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| s | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| e | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| w | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| talk | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| take | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| use | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| help | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| say | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| save | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| load | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| forward | `dial` | Pulls up dial pad on screen for player to key in phone number. |
+| look | `look` | Displays the description of the current room you are in. |
+| go | `go` | Moves player in a given direction, if it exists. |
+| n | `n` | Pulls up dial pad on screen for player to key in phone number. |
+| s | `s` | Pulls up dial pad on screen for player to key in phone number. |
+| e | `e` | Pulls up dial pad on screen for player to key in phone number. |
+| w | `w` | Pulls up dial pad on screen for player to key in phone number. |
+| talk | `talk` | Pulls up dial pad on screen for player to key in phone number. |
+| take | `take` | Pulls up dial pad on screen for player to key in phone number. |
+| use | `use` | Pulls up dial pad on screen for player to key in phone number. |
+| help | `help` | Pulls up dial pad on screen for player to key in phone number. |
+| say | `say` | Pulls up dial pad on screen for player to key in phone number. |
+| save | `save` | Pulls up dial pad on screen for player to key in phone number. |
+| load | `load` | Pulls up dial pad on screen for player to key in phone number. |
+| forward | `forward` `f` | Pulls up dial pad on screen for player to key in phone number. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | beg | `dial` | Pulls up dial pad on screen for player to key in phone number. |
 | sleep | `dial` | Pulls up dial pad on screen for player to key in phone number. |
