@@ -17,25 +17,24 @@ These will be disabled/deleted once game is fully released.
 | inventory | `i` `inv` `inventory` | Pulls up inventory screen for player to check items listed in inventory. |
 | look around | `look` | Looks at the room around you. Shows the description of the room. |
 | look | `look` | Displays the description of the current room you are in. |
-| go | `go` | Moves player in a given direction, if it exists. |
-| n | `n` | Pulls up dial pad on screen for player to key in phone number. |
-| s | `s` | Pulls up dial pad on screen for player to key in phone number. |
-| e | `e` | Pulls up dial pad on screen for player to key in phone number. |
-| w | `w` | Pulls up dial pad on screen for player to key in phone number. |
-| talk | `talk` | Pulls up dial pad on screen for player to key in phone number. |
-| take | `take` | Pulls up dial pad on screen for player to key in phone number. |
-| use | `use` | Pulls up dial pad on screen for player to key in phone number. |
-| help | `help` | Pulls up dial pad on screen for player to key in phone number. |
-| say | `say` | Pulls up dial pad on screen for player to key in phone number. |
-| save | `save` | Pulls up dial pad on screen for player to key in phone number. |
-| load | `load` | Pulls up dial pad on screen for player to key in phone number. |
-| forward | `forward` `f` | Pulls up dial pad on screen for player to key in phone number. |
+| go | `go` | Displays the available exits to the player. |
+| n | `n` | Moves player in the direction called north. A shortcut for the command `north`. |
+| s | `s` | Moves player in the direction called north. A shortcut for `south`. |
+| e | `e` | Moves player in the direction called north. A shortcut for `east`. |
+| w | `w` | Moves player in the direction called north. A shortcut for `west`. |
+| talk | `talk` | Displays who the player is able to talk to. |
+| take | `take` | Displays items that the player can take. |
+| use | `use` | Displays items that the player can use. |
+| help | `help` | Displays the command guide. |
+| say | `say` | Displays text "say what?" |
+| save | `save` | Saves the current game state under the default name. |
+| load | `load` | Loads the game from localStorage with the default name. |
+| forward | `f` `forward` | Advances the channel on the TV in the hotel room. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| beg | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| sleep | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| press | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| jump | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-
+| beg | `beg` | A random of amount of money is given to the player. Chance of not receiving anything. |
+| sleep | `sleep` | Pulls up dial pad on screen for player to key in phone number. |
+| press | `press` | Pulls up dial pad on screen for player to key in phone number. |
+| jump | `jump` | Pulls up dial pad on screen for player to key in phone number. |
 
 ***
 
