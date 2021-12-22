@@ -31,16 +31,40 @@ These will be disabled/deleted once game is fully released.
 | load | `load` | Loads the game from localStorage with the default name. |
 | forward | `f` `forward` | Advances the channel on the TV in the hotel room. |
 | dial | `dial` | Pulls up dial pad on screen for player to key in phone number. |
-| beg | `beg` | A random of amount of money is given to the player. Chance of not receiving anything. |
-| sleep | `sleep` | Pulls up dial pad on screen for player to key in phone number. |
-| press | `press` | Pulls up dial pad on screen for player to key in phone number. |
-| jump | `jump` | Pulls up dial pad on screen for player to key in phone number. |
+| beg | `beg` | A random of amount of money is given to the player. Chance of not receiving anything. Can only be used out on the streets. |
+| sleep | `sleep` | Player goes to sleep if room contains a bed. |
+| press | `press` | Player presses a button to go to a specific floor in the Sunderland Hotel. Can only be used in the elevators. |
+| jump | `jump` | Jump a random height. |
 
 ***
 
 # 1 Argument Commands
 | Command Name | In-game | Description |
 | ----------- | -------- | ----------- |
+| ring | `ring` \<item\> | Ring said item. A command used only to access Ann's House. |
 | drop | `drop` \<item\> | Drop item from inventory into current room. |
 | take | `take` \<item\> | Take item from room and put it into inventory. |
+| head | `drop` \<item\> | Drop item from inventory into current room. |
+| go | `drop` \<item\> | Drop item from inventory into current room. |
+| enter | `drop` \<item\> | Drop item from inventory into current room. |
+| use | `drop` \<item\> | Drop item from inventory into current room. |
+| say | `drop` \<item\> | Drop item from inventory into current room. |
+| save | `drop` \<item\> | Drop item from inventory into current room. |
+| load | `drop` \<item\> | Drop item from inventory into current room. |
+| open | `drop` \<item\> | Drop item from inventory into current room. |
+| drop | `drop` \<item\> | Drop item from inventory into current room. |
+| x | `drop` \<item\> | Drop item from inventory into current room. |
+| t | `drop` \<item\> | Drop item from inventory into current room. |
+| close | `drop` \<item\> | Drop item from inventory into current room. |
+| wear | `drop` \<item\> | Drop item from inventory into current room. |
+| remove | `drop` \<item\> | Drop item from inventory into current room. |
+| read | `drop` \<item\> | Drop item from inventory into current room. |
+| press | `drop` \<item\> | Drop item from inventory into current room. |
+| clean | `drop` \<item\> | Drop item from inventory into current room. |
+
+# 2 Argument Commands
+| Command Name | In-game | Description |
+| ----------- | -------- | ----------- |
+| ring | `ring` \<item\> | Ring said item. A command used only to access Ann's House. |
+| drop | `drop` \<item\> | Drop item from inventory into current room. |
 
