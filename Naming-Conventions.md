@@ -1,7 +1,7 @@
 # In Game
 **Bolded lettering indicates keywords to remember.**
 
-_Italized lettering indicates what you can do._
+_Italized lettering indicates what you can do or interact with._
 
 
 # Outside Game
