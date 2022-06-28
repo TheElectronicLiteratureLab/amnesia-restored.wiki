@@ -45,13 +45,13 @@ These will be disabled/deleted once game is fully released.
 | drop | `drop` \<item\> | Drop item from inventory into current room. |
 | take | `take` \<item\> | Take item from room and put it into inventory. |
 | head | `drop` \<item\> | Drop item from inventory into current room. |
-| go | `drop` \<item\> | Drop item from inventory into current room. |
-| enter | `drop` \<item\> | Drop item from inventory into current room. |
-| use | `drop` \<item\> | Drop item from inventory into current room. |
-| say | `drop` \<item\> | Drop item from inventory into current room. |
-| save | `drop` \<item\> | Drop item from inventory into current room. |
-| load | `drop` \<item\> | Drop item from inventory into current room. |
-| open | `drop` \<item\> | Drop item from inventory into current room. |
+| go | `go` \<place\> | Drop item from inventory into current room. |
+| enter | `enter` \<item\> | Drop item from inventory into current room. |
+| use | `use` \<item\> | Drop item from inventory into current room. |
+| say | `say` \<item\> | Drop item from inventory into current room. |
+| save | `save` \<item\> | Drop item from inventory into current room. |
+| load | `load` \<item\> | Drop item from inventory into current room. |
+| open | `open` \<item\> | Drop item from inventory into current room. |
 | drop | `drop` \<item\> | Drop item from inventory into current room. |
 | x | `drop` \<item\> | Drop item from inventory into current room. |
 | t | `drop` \<item\> | Drop item from inventory into current room. |
