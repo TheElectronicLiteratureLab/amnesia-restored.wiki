@@ -49,16 +49,16 @@ These will be disabled/deleted once game is fully released.
 | enter | `enter` \<item\> | Drop item from inventory into current room. |
 | use | `use` \<item\> | Use item if it is in your inventory |
 | say | `say` \<text\> | "You say, \<text\>" |
-| save | `save` \<item\> | Drop item from inventory into current room. |
-| load | `load` \<item\> | Drop item from inventory into current room. |
-| open | `open` \<item\> | Drop item from inventory into current room. |
-| drop | `drop` \<item\> | Drop item from inventory into current room. |
-| close | `close` \<item\> | Drop item from inventory into current room. |
-| wear | `wear` \<item\> | Drop item from inventory into current room. |
-| remove | `wear` \<item\> | Drop item from inventory into current room. |
-| read | `read` \<item\> | Drop item from inventory into current room. |
-| press | `press` \<item\> | Drop item from inventory into current room. |
-| clean | `clean` \<item\> | Drop item from inventory into current room. |
+| save | `save` \<name\> | Save game as \<name\> |
+| load | `load` \<name\> | Load \<name\> |
+| open | `open` \<item\> | If an open can be opened open it. |
+| drop | `drop` \<item\> | If an item can be dropped drop it. |
+| close | `close` \<item\> | Close item. |
+| wear | `wear` \<item\> | Wear item. |
+| remove | `wear` \<item\> | Remove \<item\>. |
+| read | `read` \<item\> | Read \<item\> |
+| press | `press` \<item\> | Press \<item\> to activate it. |
+| clean | `clean` \<item\> | Clean \<item\>. Only usable when in the streets of Manhattan. |
 
 # 2 Argument Commands
 | Command Name | In-game | Description |
